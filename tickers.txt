@@ -1,0 +1,22 @@
+# Danh sách mã cần tải từ SSI – mỗi dòng một mã. Dòng bắt đầu bằng # là ghi chú.
+# VNINDEX luôn được tải thêm để làm chỉ số tham chiếu (Beta, Alpha).
+FPT
+VNM
+VCB
+HPG
+MWG
+SAB
+MSN
+TCB
+MBB
+ACB
+SSI
+VIC
+VHM
+GAS
+PNJ
+REE
+DGC
+CTG
+BID
+VPB
